@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vidya R | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #11172b;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #11172b, #30205c);
+    gap: 35px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #c4c6d4;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero h3 {
+    color: #c4b5fd;
+}
+
+.profile {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 5px solid #9b7cff;
+    object-fit: cover;
+    box-shadow: 0 0 35px #8055e8;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+h2 {
+    text-align: center;
+    color: #a78bfa;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    color: #c4c6d4;
+    line-height: 1.9;
+}
+
+.skills, .projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill, .card {
+    background: #171e35;
+    border: 1px solid #39305e;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    flex: 1;
+    min-width: 180px;
+    transition: 0.3s;
+}
+
+.skill:hover, .card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+    box-shadow: 0 0 15px #443077;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c4c6d4;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #c4c6d4;
+    margin-bottom: 20px;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    background: #171e35;
+    border: 1px solid #514477;
+    border-radius: 8px;
+    color: white;
+}
+
+button {
+    padding: 13px 30px;
+    background: #8b5cf6;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    background: #11172b;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .profile {
+        width: 170px;
+        height: 170px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Vidya.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+
+    <div class="hero-text">
+        <h3>Hello, I'm</h3>
+        <h1>Vidya R <span>!</span></h1>
+        <h3>Aspiring Web Developer</h3>
+
+        <p>
+            I am a Computer Science Engineering student
+            specializing in Cyber Security. I am passionate
+            about technology, programming and creating
+            beautiful websites.
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+
+    <img class="profile"
+         src="https://placehold.co/300x300/30205c/ffffff?text=Vidya"
+         alt="Vidya profile placeholder">
+
+</header>
+
+<main>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an enthusiastic Computer Science Engineering
+        student interested in web development and technology.
+        I enjoy learning new programming languages, exploring
+        creative ideas and building useful projects.
+        My goal is to become a skilled IT professional.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div class="skill">C Programming</div>
+        <div class="skill">C++</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Problem Solving</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+        <article class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website designed using HTML and CSS.</p>
+        </article>
+
+        <article class="card">
+            <h3>Student Management</h3>
+            <p>A beginner project concept for managing student details.</p>
+        </article>
+
+        <article class="card">
+            <h3>Web Development</h3>
+            <p>A project exploring website design and development.</p>
+        </article>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to get in touch with me!</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Vidya R | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
